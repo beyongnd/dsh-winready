@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows readiness doctor",
+    "description": "Read-only Windows host checks for DSH agents: reserved ports, long paths, UTF-8 code page, shell and Python resolution, temp residue, plus safe fix plans."
+  }
+}

@@ -1,0 +1,9 @@
+# dsh-winready bundle layer: inserts the Windows readiness doctor row.
+# Override any option under this row in your profile's cordis.patch.yml:
+#   - id: dsh-winready
+#     config:
+#       webPort: 3080
+#       disabledChecks: []
+- insert:
+    - id: dsh-winready
+      name: dsh-winready

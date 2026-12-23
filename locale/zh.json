@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows 环境体检",
+    "description": "给 DSH 代理用的只读 Windows 主机体检:保留端口、长路径、UTF-8 代码页、Shell 与 Python 解析、临时目录残留,并给出安全修复方案。"
+  }
+}
