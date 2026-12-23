@@ -34,6 +34,14 @@
   ],
   "author": "dsh-winready contributors",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyongnd/dsh-winready.git"
+  },
+  "homepage": "https://github.com/beyongnd/dsh-winready#readme",
+  "bugs": {
+    "url": "https://github.com/beyongnd/dsh-winready/issues"
+  },
   "engines": {
     "node": ">=22.19.0",
     "dsh": ">=0.3.0-alpha.1 <0.4.0-0"
